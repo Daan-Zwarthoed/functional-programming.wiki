@@ -7,5 +7,5 @@
 * [Niet ingevulde antwoorden vullen met niet ingevuld](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Niet-ingevulde-antwoorden-vullen-met-niet-ingevuld)
 
 ### Change key functions
-* 
+* [change keys formulier aanmaken](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Change-keys-form-aanmaken)
 * 
