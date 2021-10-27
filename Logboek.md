@@ -9,3 +9,7 @@ Vandaag de algemene uitleg gehad over wat we kunnen verwachten bij dit vak. Beet
 * Als de eerste character van een string een nummer is word de rest weggehaald en wordt het geen string maar een nummer
 * De parse functie's in een module gezet
 * Checkboxes zodat je kan kiezen welke schoonmaak wel en niet wordt uitgevoerd
+* Zo gemaakt dat je zelf de keys van de vragen kan veranderen
+
+### Woensdag 27 oktober
+* Presentatie refresher wiki gekregen
