@@ -1,0 +1,11 @@
+### Logboek elke dag
+* [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
+
+### Parse functions
+* [Eerste karakter van een string een hoofdletter](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Eerste-karakter-van-een-string-hoofdletter)
+* [Strings omzetten naar de nummers die erbij horen](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Strings-omzetten-naar-de-nummers-die-erbij-horen)
+* [Niet ingevulde antwoorden vullen met niet ingevuld](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Niet-ingevulde-antwoorden-vullen-met-niet-ingevuld)
+
+### Change key functions
+* 
+* 
