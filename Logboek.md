@@ -13,3 +13,5 @@ Vandaag de algemene uitleg gehad over wat we kunnen verwachten bij dit vak. Beet
 
 ### Woensdag 27 oktober
 * Presentatie refresher wiki gekregen
+* Veel andere mensen geholpen met hun code
+* Veel gewerkt aan de documentatie
