@@ -1,6 +1,8 @@
 ### Maandag 25 oktober
 
-Vandaag de algemene uitleg gehad over wat we kunnen verwachten bij dit vak. Beetje begonnen aan een opschoon script schrijven. Hoofdletters aan het begin van een string en niet ingevulde vragen wordt niet ingevuld neergezet
+* Algemene uitleg over wat we kunne verwachten bij dit vak
+* Hoofdletters aan het begin van een string 
+* Niet ingevulde vragen worden verangen door niet ingevuld
 
 ### Dinsdag 26 oktober
 
