@@ -17,6 +17,7 @@
 
 ### More info functions
 * [Show more info](https://github.com/Daan-Zwarthoed/functional-programming/wiki/More-info-showMoreInfo)
+* [Hide more info](https://github.com/Daan-Zwarthoed/functional-programming/wiki/hide-more-info-functie)
 
 # Week 2
 ### Logboek elke dag
