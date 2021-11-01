@@ -3,7 +3,7 @@
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
 
 ### Main.js functions
-
+* [Event listeners](https://github.com/Daan-Zwarthoed/functional-programming/wiki/event-listeners)
 
 ### Parse functions
 * [Eerste karakter van een string een hoofdletter](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Eerste-karakter-van-een-string-hoofdletter)
