@@ -1,5 +1,9 @@
+# Week 1
 ### Logboek elke dag
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
+
+### Main.js functions
+
 
 ### Parse functions
 * [Eerste karakter van een string een hoofdletter](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Eerste-karakter-van-een-string-hoofdletter)
@@ -10,3 +14,9 @@
 * [change keys formulier aanmaken](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Change-keys-form-aanmaken)
 * [Verander de keys in de dataset](https://github.com/Daan-Zwarthoed/functional-programming/wiki/verander-de-keys-in-de-dataset)
 * [Input velden legen](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Input-velden-legen)
+
+# Week 2
+### Logboek elke dag
+* [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
+
+### Gekozen api
