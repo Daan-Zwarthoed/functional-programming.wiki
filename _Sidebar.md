@@ -16,7 +16,7 @@
 * [Input velden legen](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Input-velden-legen)
 
 ### More info functions
-* 
+* [Show more info](https://github.com/Daan-Zwarthoed/functional-programming/wiki/More-info-showMoreInfo)
 
 # Week 2
 ### Logboek elke dag
