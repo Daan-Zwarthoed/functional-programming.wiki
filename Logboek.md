@@ -17,3 +17,13 @@
 * Presentatie refresher wiki gekregen
 * Veel andere mensen geholpen met hun code
 * Veel gewerkt aan de documentatie
+
+### Donderdag 28 oktober
+Absent
+
+### Vrijdag 29 oktober 
+Absent
+
+### Maandag 1 november
+* Api gekozen
+* Basic api implementatie gemaakt 
