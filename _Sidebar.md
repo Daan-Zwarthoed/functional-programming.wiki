@@ -15,6 +15,9 @@
 * [Verander de keys in de dataset](https://github.com/Daan-Zwarthoed/functional-programming/wiki/verander-de-keys-in-de-dataset)
 * [Input velden legen](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Input-velden-legen)
 
+### More info functions
+* 
+
 # Week 2
 ### Logboek elke dag
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
