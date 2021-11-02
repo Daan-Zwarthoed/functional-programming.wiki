@@ -14,3 +14,5 @@ async function getStuff() {
   });
 }
 ```
+
+Hier call ik alle getters in de fetches.js om de meest populaire artiest/nummer voor het geselecteerde land en de wereld op te halen. Dit log ik dan met daarvoor wat het is.
