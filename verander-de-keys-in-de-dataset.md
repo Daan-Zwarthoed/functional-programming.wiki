@@ -1,21 +1,23 @@
 ```
+// Voor elk ingevuld formulier worden de keys verandert
 export async function changeKeys(data, event) {
-  let removeKeys = [];
+  const removeKeys = [];
   await data.forEach((dataElement) => {
     for (let i = 0; i < Object.keys(dataElement).length; i++) {
       if (event.target[i]) {
         if (event.target[i].value) {
           let dataIndex = Object.keys(dataElement)[i];
-          dataElement[event.target[i].value] = dataElement[dataIndex];
+          dataElement[event.target[i].value] = dataElement[dataIndex]; // Maakt een nieuw key:value pair aan met de nieuwe key en de oude value
           removeKeys.push(dataIndex);
-          if (event.target[i].parentElement.previousElementSibling.textContent === dataIndex) {
-            event.target[i].parentElement.previousElementSibling.textContent = event.target[i].value;
+          if (event.target[i].parentElement.previousElementSibling.previousElementSibling.children[0].textContent === dataIndex) {
+            event.target[i].parentElement.previousElementSibling.previousElementSibling.children[0].textContent = event.target[i].value; // Verandert de oude key naar de nieuwe key in de tabel
           }
         }
       }
     }
   });
 
+  // Als de nieuwe key:value pairs zijn aangemaakt worden de oude verwijderd. Dit gebeurt pas achteraf want anders krijg je errors.
   await data.forEach((dataElement) => {
     removeKeys.forEach((removeKey) => {
       delete dataElement[removeKey];
