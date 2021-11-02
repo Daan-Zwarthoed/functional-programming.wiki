@@ -1,4 +1,5 @@
 ```
+// Loopt door alle inputs en leegt de value
 export function emptyInputs(event) {
   for (let i = 0; i < event.target.length; i++) {
     if (event.target[i]) {
