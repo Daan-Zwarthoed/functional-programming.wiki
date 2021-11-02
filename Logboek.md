@@ -25,11 +25,14 @@ Absent
 Absent
 
 ### Maandag 1 november
+* Api uitleg gekregen
 * Api gekozen
 * Basic api implementatie gemaakt 
+* Documentatie uitleg gekregen
 * Aan documentatie gezeten
 * Code cleanup
 
 ### Dinsdag 2 november
+* Uitleg gekregen over aysnc await
 * Refactor van code
 * Documentatie geschreven
