@@ -2,7 +2,7 @@
 ### Logboek elke dag
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
 
-### Main.js functions
+### Main functions
 * [Event listeners](https://github.com/Daan-Zwarthoed/functional-programming/wiki/event-listeners)
 * [Parse functions](https://github.com/Daan-Zwarthoed/functional-programming/wiki/parse-functions)
 
@@ -26,3 +26,9 @@
 
 ### Gekozen api
 * [Gekozen API en idee voor week 3](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Gekozen-API-en-idee-voor-week-3)
+
+### Main functions
+* [haal spullen op](https://github.com/Daan-Zwarthoed/functional-programming/wiki/main-functions-week-2)
+
+### Fetches functions
+* [Alle getters](https://github.com/Daan-Zwarthoed/functional-programming/wiki/alle-getters)
