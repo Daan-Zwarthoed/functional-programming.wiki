@@ -25,3 +25,4 @@
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
 
 ### Gekozen api
+* [Gekozen API en idee voor week 3](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Gekozen-API-en-idee-voor-week-3)
