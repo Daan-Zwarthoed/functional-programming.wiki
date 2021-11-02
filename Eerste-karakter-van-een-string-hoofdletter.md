@@ -1,9 +1,8 @@
 ````
-export async function upperCaseFunc(dataElement, dataIndex) {
+// Maakt de eerste karakter van elke string een hoofdletter
+export function upperCaseFunc(dataElement, dataIndex) {
   if (typeof dataElement[dataIndex] === "string") {
-    dataElement[dataIndex] =
-      dataElement[dataIndex].charAt(0).toUpperCase() +
-      dataElement[dataIndex].slice(1);
+    dataElement[dataIndex] = dataElement[dataIndex].charAt(0).toUpperCase() + dataElement[dataIndex].slice(1); // Maakt van het antwoord de eerste karakater een hoofdletter
   }
 }
 ````
