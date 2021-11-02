@@ -27,3 +27,9 @@ Absent
 ### Maandag 1 november
 * Api gekozen
 * Basic api implementatie gemaakt 
+* Aan documentatie gezeten
+* Code cleanup
+
+### Dinsdag 2 november
+* Refactor van code
+* Documentatie geschreven
