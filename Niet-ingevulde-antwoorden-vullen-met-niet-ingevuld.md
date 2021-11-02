@@ -1,5 +1,6 @@
 ```
-export async function notAnswerdFunc(dataElement, dataIndex) {
+// Als het antwoord leeg is wordt er niet ingevuld van gemaakt.
+export function notAnswerdFunc(dataElement, dataIndex) {
   if (dataElement[dataIndex] === "") {
     dataElement[dataIndex] = "Niet ingevuld";
   }
