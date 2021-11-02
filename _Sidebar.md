@@ -31,4 +31,5 @@
 * [haal spullen op](https://github.com/Daan-Zwarthoed/functional-programming/wiki/main-functions-week-2)
 
 ### Fetches functions
-* [Alle getters](https://github.com/Daan-Zwarthoed/functional-programming/wiki/alle-getters)
+* [Fetches land](https://github.com/Daan-Zwarthoed/functional-programming/wiki/fetches land)
+* [Fetches wereld](https://github.com/Daan-Zwarthoed/functional-programming/wiki/fetches wereld)
