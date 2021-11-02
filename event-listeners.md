@@ -1,10 +1,10 @@
 ```
 parseForm.addEventListener("submit", async function (event) {
   event.preventDefault();
-  data = JSON.parse(dataIn.value);
-  makeChangeKeysForm(data);
-  await parseFunction();
-  dataOut.textContent = JSON.stringify(data);
+  data = JSON.parse(dataIn.value); // Maakt data object data uit de dataIn textarea
+  makeChangeKeysForm(data); // Laat het changekeysform zien
+  await parseFunction(); // Schoont de data op
+  dataOut.textContent = JSON.stringify(data); // Maakt dataOut textarea het opgeschoonde data object
 });
 ```
 Dit is voor het formulier om de data op te schonen. Dit slaat de data op in het data object en called dan de functie om het keys veranderen form te laten zien en called daarna de functie die de data gaat opschonen. ([Lees hier meer](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Eerste-karakter-van-een-string-hoofdletter))
@@ -13,9 +13,9 @@ Als dat opgeschoond is wordt het toegevoegd aan de data out textarea.
 ```
 changeKeysForm.addEventListener("submit", async function (event) {
   event.preventDefault();
-  await changeKeys(data, event);
-  emptyInputs(event);
-  dataOut.textContent = JSON.stringify(data);
+  emptyInputs(event); // Leegt de inputs
+  await changeKeys(data, event); // Verandert de keys voor elk antwoord
+  dataOut.textContent = JSON.stringify(data); // Maakt dataOut textarea het data object met nieuwe keys
 });
 ```
 als je het formulier submit wordt de keys veranderdt. ([Lees hier meer](https://github.com/Daan-Zwarthoed/functional-programming/wiki/verander-de-keys-in-de-dataset)) en de inputs worden geleegd. ([Lees hier meer](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Input-velden-legen)). Daarna wordt de dataset met de veranderde keys toegevoegd aan de data out textarea.
@@ -24,9 +24,9 @@ als je het formulier submit wordt de keys veranderdt. ([Lees hier meer](https://
 table.addEventListener("click", function (event) {
   if (event.target.id === "moreInfo") {
     if (!event.target.classList.contains("active")) {
-      showMoreInfo(data, event);
+      showMoreInfo(data, event); // Laat meer info zien
     } else {
-      hideMoreInfo(event);
+      hideMoreInfo(event); // Haalt meer info weg
     }
   }
 });
