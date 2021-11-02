@@ -1,6 +1,7 @@
 ```
+// De lijst met meer info wordt verwijdert
 export function hideMoreInfo(event) {
-  event.target.parentElement.previousElementSibling.children[1].remove();
+  event.target.parentElement.previousElementSibling.children[1].remove(); // Verwijdert de lijst naast het pijltje
   event.target.classList.remove("active");
 }
 ```
