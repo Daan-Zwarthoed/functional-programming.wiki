@@ -1,14 +1,16 @@
 ```
-async function asyncParseFunctions(dataElement, dataIndex) {
-  if (hoofdletters.checked) await upperCaseFunc(dataElement, dataIndex);
-  if (getallenBegin.checked) await stringToDigitFunc(dataElement, dataIndex);
-  if (nietIngevuld.checked) await notAnswerdFunc(dataElement, dataIndex);
+// Called alle cleanup functies na het checken of ze gebruikt moeten worden
+function asyncParseFunctions(dataElement, dataIndex) {
+  if (hoofdletters.checked) upperCaseFunc(dataElement, dataIndex);
+  if (getallenBegin.checked) stringToDigitFunc(dataElement, dataIndex);
+  if (nietIngevuld.checked) notAnswerdFunc(dataElement, dataIndex);
 }
 
+// Loopt door elk antwoord en maakt ze schoon
 async function parseFunction() {
   await data.forEach((dataElement) => {
     for (let i = 0; i < Object.keys(dataElement).length; i++) {
-      let dataIndex = Object.keys(dataElement)[i];
+      const dataIndex = Object.keys(dataElement)[i];
       asyncParseFunctions(dataElement, dataIndex);
     }
   });
