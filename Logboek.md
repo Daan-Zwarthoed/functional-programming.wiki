@@ -31,6 +31,7 @@ Absent
 * Documentatie uitleg gekregen
 * Aan documentatie gezeten
 * Code cleanup
+* Andere geholpen met hun code
 
 ### Dinsdag 2 november
 * Uitleg gekregen over aysnc await
