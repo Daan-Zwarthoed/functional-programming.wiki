@@ -36,3 +36,6 @@ Absent
 * Uitleg gekregen over aysnc await
 * Refactor van code
 * Documentatie geschreven
+
+### Woensdag 3 november
+* Peer feedback aan Koen Haagsma gegeven
