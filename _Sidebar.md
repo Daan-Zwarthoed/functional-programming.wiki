@@ -3,7 +3,7 @@
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
 
 ### Concept 
-* [Concept](https://github.com/Daan-Zwarthoed/functional-programming/wiki/concept-week-1)
+* [Concept week 1](https://github.com/Daan-Zwarthoed/functional-programming/wiki/concept-week-1)
 
 ### Main functions
 * [Event listeners](https://github.com/Daan-Zwarthoed/functional-programming/wiki/event-listeners)
@@ -28,7 +28,7 @@
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
 
 ### Concept 
-* [Concept](https://github.com/Daan-Zwarthoed/functional-programming/wiki/concept-week-2)
+* [Concept week 2](https://github.com/Daan-Zwarthoed/functional-programming/wiki/concept-week-2)
 
 ### Main functions
 * [haal spullen op](https://github.com/Daan-Zwarthoed/functional-programming/wiki/main-functions-week-2)
