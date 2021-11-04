@@ -41,6 +41,9 @@ Absent
 ### Woensdag 3 november
 * Peer feedback aan Koen Haagsma gegeven
 * Feedback van Koen verwerkt
+  * Sommige functie namen onduidelijk
+  * let waar const moet
+  * readme en wiki verder uitbreiden
 * Gewerkt aan documentatie
 
 ### Donderdag 4 november
