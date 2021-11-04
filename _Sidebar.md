@@ -36,3 +36,6 @@
 ### Fetches functions
 * [Fetches land](https://github.com/Daan-Zwarthoed/functional-programming/wiki/fetches-land)
 * [Fetches wereld](https://github.com/Daan-Zwarthoed/functional-programming/wiki/fetches-wereld)
+
+# Reflectie
+* [Reflectie](https://github.com/Daan-Zwarthoed/functional-programming/wiki/reflectie)
