@@ -2,6 +2,9 @@
 ### Logboek elke dag
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
 
+### Concept 
+* [Concept week 1](https://github.com/Daan-Zwarthoed/functional-programming/wiki/concept-week-1)
+
 ### Main functions
 * [Event listeners](https://github.com/Daan-Zwarthoed/functional-programming/wiki/event-listeners)
 * [Parse functions](https://github.com/Daan-Zwarthoed/functional-programming/wiki/parse-functions)
@@ -24,8 +27,8 @@
 ### Logboek elke dag
 * [Logboek](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Logboek)
 
-### Gekozen api
-* [Gekozen API en idee voor week 3](https://github.com/Daan-Zwarthoed/functional-programming/wiki/Gekozen-API-en-idee-voor-week-3)
+### Concept 
+* [Concept week 2](https://github.com/Daan-Zwarthoed/functional-programming/wiki/concept-week-2)
 
 ### Main functions
 * [haal spullen op](https://github.com/Daan-Zwarthoed/functional-programming/wiki/main-functions-week-2)
@@ -33,3 +36,6 @@
 ### Fetches functions
 * [Fetches land](https://github.com/Daan-Zwarthoed/functional-programming/wiki/fetches-land)
 * [Fetches wereld](https://github.com/Daan-Zwarthoed/functional-programming/wiki/fetches-wereld)
+
+# Reflectie
+* [Reflectie](https://github.com/Daan-Zwarthoed/functional-programming/wiki/reflectie)
